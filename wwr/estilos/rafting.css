@@ -235,3 +235,170 @@ footer p {
 .pagina-contato .galeria img {
     display: grid;
 }
+/* Página de inicial */
+
+.pagina-inicial .acoes-inicio,
+.pagina-inicial .experiencias {
+    width: min(840px, calc(100% - 32px));
+    margin: 24px auto;
+    padding: 0;
+}
+
+.pagina-inicial .acoes-inicio,
+.pagina-inicial .grade-experiencias {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.pagina-inicial .acoes-inicio > section,
+.pagina-inicial .grade-experiencias > article {
+    margin: 0;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #eef8f2;
+}
+
+.pagina-inicial main h2 {
+    margin-bottom: 16px;
+}
+
+.pagina-inicial .grade-experiencias img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.pagina-inicial main p {
+    margin: 8px 0 16px;
+    padding: 0;
+}
+
+.pagina-inicial .newsletter form {
+    display: grid;
+    gap: 8px;
+}
+
+.pagina-inicial .newsletter input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #65756b;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.pagina-inicial .botao {
+    display: inline-block;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 6px;
+    background-color: #24533e;
+    color: white;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .pagina-inicial .acoes-inicio,
+    .pagina-inicial .grade-experiencias {
+        grid-template-columns: 1fr;
+    }
+}
+/*Pagina Passeios*/
+.pagina-passeios main {
+    width: min(100%, 840px);
+    padding: 24px 16px;
+}
+
+.pagina-passeios main > section {
+    margin: 0 0 28px;
+    padding: 0;
+}
+
+.pagina-passeios main > .abertura-passeios {
+    padding: 24px;
+    border-radius: 12px;
+    background-color: var(--cor-fundo-nav);
+    text-align: center;
+}
+
+.pagina-passeios .abertura-passeios h1 {
+    padding: 0;
+    opacity: 1;
+    background-color: transparent;
+}
+
+.pagina-passeios main p {
+    margin: 12px 0;
+    padding: 0;
+    line-height: 1.5;
+}
+
+.pagina-passeios .botao-contato {
+    display: inline-block;
+    padding: 12px 18px;
+    border-radius: 6px;
+    background-color: #24533e;
+    color: white;
+    font-weight: bold;
+}
+
+.pagina-passeios main h2 {
+    margin-bottom: 16px;
+}
+
+.pagina-passeios .grade-passeios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 16px;
+}
+
+.pagina-passeios .grade-passeios article {
+    margin: 0;
+    padding: 14px;
+    border-radius: 12px;
+    background-color: #eef8f2;
+}
+
+.pagina-passeios .grade-passeios img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.pagina-passeios .tabela-passeios {
+    overflow-x: auto;
+}
+
+.pagina-passeios table {
+    width: 100%;
+    min-width: 580px;
+    border-collapse: collapse;
+}
+
+.pagina-passeios caption {
+    padding-bottom: 8px;
+    text-align: left;
+}
+
+.pagina-passeios th,
+.pagina-passeios td {
+    padding: 10px;
+    border: 1px solid #9eb5a8;
+    text-align: left;
+}
+
+.pagina-passeios thead {
+    background-color: var(--cor-fundo-nav);
+}
+
+.pagina-passeios tbody tr:nth-child(even) {
+    background-color: #eef8f2;
+}
